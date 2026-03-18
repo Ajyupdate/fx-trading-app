@@ -2,7 +2,7 @@
 
 A production-grade FX trading application built with NestJS, featuring wallet management, currency conversion, and comprehensive transaction history.
 
-## 🚀 Features
+## Features
 
 - **User Authentication**: Registration with email verification, JWT-based authentication
 - **Wallet Management**: Multi-currency wallet with atomic operations
@@ -22,14 +22,14 @@ A production-grade FX trading application built with NestJS, featuring wallet ma
 - **FX API**: ExchangeRate-API.com
 - **Docs**: Swagger (OpenAPI 3.0)
 
-## 📋 Prerequisites
+## Prerequisites
 
 - Node.js (v18+)
 - MySQL (v8.0+)
 - Redis (v6.0+)
 - npm or yarn
 
-## 🚀 Installation
+## Installation
 
 1. **Clone the repository**
    ```bash
@@ -70,7 +70,7 @@ A production-grade FX trading application built with NestJS, featuring wallet ma
    npm run start:prod
    ```
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### Authentication (`/auth`)
 
@@ -80,7 +80,7 @@ A production-grade FX trading application built with NestJS, featuring wallet ma
 | POST | `/auth/verify` | Verify email with OTP |
 | POST | `/auth/login` | Login and get JWT token |
 
-### Wallet (`/wallet`) - 🔒 Protected
+### Wallet (`/wallet`) - Protected
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -102,7 +102,7 @@ A production-grade FX trading application built with NestJS, featuring wallet ma
 | GET | `/transactions` | Get transaction history (paginated) |
 | GET | `/transactions/:reference` | Get transaction by reference |
 
-## 🔒 Authentication
+## Authentication
 
 All protected endpoints require a JWT token in the Authorization header:
 
@@ -110,7 +110,7 @@ All protected endpoints require a JWT token in the Authorization header:
 Authorization: Bearer <your-jwt-token>
 ```
 
-## 📊 API Documentation
+## API Documentation
 
 Once the application is running, visit:
 - **Swagger UI**: `http://localhost:3000/api/docs`
@@ -138,7 +138,7 @@ Once the application is running, visit:
 - **No Rounding Errors**: Prevents financial discrepancies
 - **Industry Standard**: Compliance with financial regulations
 
-## 🎯 Key Features
+##  Key Features
 
 ### Atomic Wallet Operations
 All wallet operations use database transactions with pessimistic locking:
@@ -187,7 +187,7 @@ npm run test:cov
 npm run test:e2e
 ```
 
-## 📝 Environment Variables
+## Environment Variables
 
 ```env
 # Database
@@ -219,24 +219,7 @@ FX_API_BASE_URL=https://v6.exchangerate-api.com/v6
 ALLOWED_ORIGINS=http://localhost:3000,http://localhost:3001
 ```
 
-## 🚀 Deployment
 
-### Docker Deployment
-```bash
-# Build image
-docker build -t fx-trading-app .
-
-# Run container
-docker run -p 3000:3000 --env-file .env fx-trading-app
-```
-
-### Production Considerations
-- Use environment variables for all configuration
-- Enable SSL/TLS for production
-- Configure reverse proxy (nginx/Apache)
-- Set up database backups
-- Monitor Redis memory usage
-- Implement rate limiting
 
 ## 📈 Monitoring & Logging
 
@@ -245,26 +228,8 @@ docker run -p 3000:3000 --env-file .env fx-trading-app
 - **Performance Metrics**: Request/response timing
 - **Health Checks**: Database and Redis connectivity
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🆘 Support
-
-For support and questions:
-- Create an issue in the repository
-- Check the API documentation at `/api/docs`
-- Review the environment configuration
-
-## 🎯 Assumptions & Limitations
+## Assumptions & Limitations
 
 ### FX Rates
 - **Supported Currencies**: NGN, USD, EUR, GBP, CAD, JPY
